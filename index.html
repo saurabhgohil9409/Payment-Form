@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Form</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+  <div class="payment-box">
+    <form id="paymentForm">
+      <h1 class="main">PAYMENT FORM</h1>
+      <hr>
+      <h6>Required Fields are followed by *</h6>
+
+      <h2 class="submain">Contact Information</h2>
+      <p>Name:* <input type="text" name="name" placeholder="Enter Your Name" required></p>
+      <br>
+      <p>Gender:*</p>
+      <fieldset>
+        <p>
+          <input type="radio" name="gender" id="Male" required> Male   
+          <input type="radio" name="gender" id="Female" required> Female 
+        </p>
+      </fieldset>
+      <br>
+      <p>Address:* <textarea name="Address" id="Address" cols="30" rows="5" required placeholder="Enter your Address"></textarea></p>
+      <p>Email:* <input type="email" name="email" id="email" required placeholder="xyz123@gmail.com"></p>
+      <p>Pincode:* <input type="text" id="pincode" inputmode="numeric" maxlength="6" required placeholder="Enter PIN Code"></p>
+      <hr>
+
+      <h2 class="submain">Payment Information</h2>
+      <p>Card type:*
+        <div class="dropdown" id="cardDropdown">
+          <div class="dropdown-selected">
+            --Select Card Type--
+          </div>
+          <div class="dropdown-list">
+            <div class="dropdown-item" data-value="visa">
+              <img src="visa.png" alt="Visa"> Visa
+            </div>
+            <div class="dropdown-item" data-value="mastercard">
+              <img src="mastercard.png" alt="MasterCard"> MasterCard
+            </div>
+            <div class="dropdown-item" data-value="rupay">
+              <img src="rupay.png" alt="RuPay"> RuPay
+            </div>
+          </div>
+        </div>
+      </p>
+
+      <p>Card Number:*
+        <div class="card-input">
+          <input class="card-box" type="text" maxlength="4" placeholder="----" required>
+          <input class="card-box" type="text" maxlength="4" placeholder="----" required>
+          <input class="card-box" type="text" maxlength="4" placeholder="----" required>
+          <input class="card-box" type="text" maxlength="4" placeholder="----" required>
+          <input type="hidden" id="cardNumber" name="cardNumber">
+        </div>
+      </p>
+
+      <p>Expiration date:* <input type="date" name="Expiration" id="Expiration" required></p>
+      <p>CVV:* <input type="password" name="cvv" id="cvv" maxlength="4" required placeholder="1234"></p>
+
+      <input type="submit" class="button" value="Pay Now">
+    </form>
+  </div>
+
+  <script src="payment.js"></script>
+</body>
+</html>
+

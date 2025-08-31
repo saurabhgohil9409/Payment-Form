@@ -1,0 +1,183 @@
+*{
+        box-sizing: border-box;
+        border-color: black;
+}
+body{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 17px;
+        margin: 15px 30px;
+        padding: 8px;
+        background-color: #F8FAFC; /* Light grayish-blue */
+        color: #1F2937;
+}
+div{
+        background-color: #EFF6FF; /* Light green tint */
+        padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #00a965; /* Soft green border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  max-width: 400px;
+  margin: 45px auto;
+}
+
+p{
+        font-family: 'Times New Roman', Times, serif;
+        margin: 0px;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select,
+textarea{
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #2563EB; /* Light border */
+        border-radius: 8px;
+        margin-top: 1px;
+        margin-bottom: 15px;
+        font-size: 15px;
+        background-color: #FFFFFF;
+        appearance: none; 
+}
+
+
+fieldset{
+        background-color: #fff;
+        border: 1px solid #ccc;  
+        border-radius:7px ;
+        padding: 10px;
+        margin-left: 0%;
+        margin-bottom: 15px;
+}
+.main{
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 900;
+}
+.submain{
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+        text-decoration:underline;
+}
+input::placeholder {
+        font-family: 'Poppins', sans-serif; 
+        font-size: 14px;                   
+        font-weight: 500;                  
+        color: #9CA3AF;                   
+        opacity: 1;                        
+      }
+      
+input[type="submit"]{
+        display: block;
+  width: 100%;  
+  height: 50px;
+  margin: 0 auto;            /* Center align */
+  padding: 12px;
+  background-color: #2563EB; /* Blue button */
+  color: #FFFFFF;            /* White text */
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease; 
+}
+input[type="submit"]:hover{
+        background-color: #1E40AF;
+        border: 2px solid rgb(14, 4, 77);
+}
+.card-input {
+        display: flex;
+        gap: 5px; /* Space between boxes */
+        justify-content: center;
+        align-items: center;
+        margin: 0px 0px 5% 0px;
+        padding-bottom: 5px;
+        border: 1px solid #D1D5DB;
+}
+      
+.card-box {
+        width: 60px;
+        height: 30px;
+        text-align: center;
+        font-size: 18px;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 600;
+        border: 1px solid #D1D5DB;
+        outline: none;
+        margin: 0%;
+        transition: border-color 0.3s ease;
+}
+      
+.card-box:focus {
+        border-color: #002169;
+        border: 2px solid blue; 
+}
+      
+
+      .dropdown {
+        margin-top: 2px;
+        position: relative;
+        width: 100%;
+        height: 50px;
+        user-select: none;
+        border-radius: 6px;
+        padding: 0px;
+        margin-bottom: 15px;
+        }
+
+      .dropdown-selected {
+        display: flex;
+        margin-top: 2px;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        justify-content: flex-start;
+        border: 1px solid #2563EB;
+        border-radius: 6px;
+        background: #fff;
+        cursor: pointer;
+        margin: 0px;
+      }
+      
+      .dropdown-selected img {
+        width: 25px;
+        margin-right: 8px;
+      }
+      
+      .dropdown-list {
+        display: none;
+        position: absolute;
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+        background: #fff;
+        border: 2px solid #D1D5DB;
+        border-radius: 6px;
+        z-index: 100;
+        }
+
+      .dropdown-item { 
+        margin: 10px;
+        display: flex;
+        width: 95%;
+        align-items: center;
+        padding: 10px;
+        cursor: pointer;
+      }
+      
+      .dropdown-item img {
+        width: 25px;
+        margin-right: 8px;
+      }
+      
+      .dropdown-item:hover {
+        background: #9fbfff;
+      }
+      
+      /* Show dropdown when active */
+      .dropdown.active .dropdown-list {
+        display: block;
+      }
